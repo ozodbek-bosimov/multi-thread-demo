@@ -10,5 +10,3 @@ Quick run:
 - Multi-process demo: `python3 multi-process-demo/main.py`
 
 Requirements: Python 3.x, Go toolchain (for Go example), and a C compiler with pthread support.
-
-If you want, I can inspect and fix runtime issues next.
